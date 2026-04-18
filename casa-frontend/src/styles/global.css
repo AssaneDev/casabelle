@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-brand-black: #0D0D0D;
+    --color-accent: #C8A96E;
+    --color-off-white: #FAFAFA;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-off-white text-brand-black font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-brand-black text-white font-body font-medium text-sm tracking-widest uppercase transition-all duration-200 hover:bg-accent hover:text-brand-black disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-brand-black text-brand-black font-body font-medium text-sm tracking-widest uppercase transition-all duration-200 hover:bg-brand-black hover:text-white disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-4 py-2 text-brand-black font-body text-sm tracking-wide transition-colors duration-200 hover:text-accent;
+  }
+
+  .input-base {
+    @apply w-full px-4 py-3 bg-transparent border border-gray-200 text-brand-black placeholder-gray-400 font-body text-sm focus:outline-none focus:border-brand-black transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-white border border-gray-100 overflow-hidden;
+  }
+
+  .section-title {
+    @apply font-heading text-3xl md:text-4xl text-brand-black font-light tracking-wide;
+  }
+
+  .section-subtitle {
+    @apply font-body text-sm text-gray-500 tracking-widest uppercase;
+  }
+
+  .price {
+    @apply font-body font-medium text-brand-black;
+  }
+
+  .price-sale {
+    @apply font-body font-medium text-red-600;
+  }
+
+  .price-compare {
+    @apply font-body text-gray-400 line-through;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 text-xs font-body font-medium tracking-wide uppercase;
+  }
+
+  .badge-new {
+    @apply badge bg-brand-black text-white;
+  }
+
+  .badge-sale {
+    @apply badge bg-red-600 text-white;
+  }
+
+  .badge-accent {
+    @apply badge bg-accent text-brand-black;
+  }
+
+  .skeleton {
+    @apply animate-pulse bg-gray-100;
+  }
+
+  /* Scroll shop full-viewport */
+  .scroll-shop-container {
+    @apply fixed inset-0 overflow-hidden;
+  }
+
+  .scroll-shop-slide {
+    @apply w-full h-full flex-shrink-0;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .snap-y-mandatory {
+    scroll-snap-type: y mandatory;
+  }
+
+  .snap-start {
+    scroll-snap-align: start;
+  }
+}

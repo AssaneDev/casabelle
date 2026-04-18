@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php --version)",
+      "Bash(composer --version)",
+      "Bash(npm --version)",
+      "Bash(composer create-project:*)",
+      "Bash(npm create:*)",
+      "Bash(php artisan:*)",
+      "Bash(composer install:*)",
+      "Bash(npm install:*)",
+      "Bash(composer require:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run:*)",
+      "Bash(composer show:*)",
+      "Bash(curl -s http://localhost:8000/api/v1/products)",
+      "Bash(curl:*)",
+      "Bash(node -e ':*)",
+      "Bash(npx vite:*)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\({**d.get\\('dependencies',{}\\), **d.get\\('devDependencies',{}\\)}, indent=2\\)\\)\")",
+      "Bash(ls:*)",
+      "Bash(npx vue-tsc:*)",
+      "Bash(taskkill /f /im node.exe)",
+      "Bash(taskkill //f //im node.exe)",
+      "Bash(xargs grep:*)",
+      "Bash(composer config:*)",
+      "Bash(php -r \"require 'vendor/autoload.php'; echo app\\(\\)->version\\(\\);\")",
+      "Bash(composer search:*)",
+      "Bash(composer info:*)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); versions=list\\(d['package']['versions'].keys\\(\\)\\); print\\('\\\\n'.join\\(versions[:20]\\)\\)\")",
+      "Bash(composer remove:*)",
+      "Bash(powershell:*)",
+      "Bash(taskkill /f /im php.exe)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
